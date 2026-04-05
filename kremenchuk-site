@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє улюблене місце — Кременчук</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Моє улюблене місце</h1>
+    <p>Місто Кременчук</p>
+</header>
+
+<section>
+    <h2>Чому я люблю це місце</h2>
+    <p>
+        Кременчук — це затишне місто в Україні, розташоване на березі Дніпра.
+        Мені подобається це місце через його спокійну атмосферу, красиві краєвиди
+        та приємні спогади, пов’язані з цим містом.
+    </p>
+</section>
+
+<section>
+    <h2>Природа та краєвиди</h2>
+    <p>
+        У Кременчуці є чудові місця для відпочинку: парки, набережна та річка Дніпро.
+        Тут можна гуляти, відпочивати з друзями або просто насолоджуватися природою.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Kremenchuk_embankment.jpg" alt="Набережна Кременчука">
+</section>
+
+<section>
+    <h2>Цікаві місця</h2>
+    <p>
+        У місті є багато цікавих місць: парк Миру, центральна площа, торгові центри
+        та різні кафе. Це робить місто живим і комфортним для життя.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Kremenchuk_city_center.jpg" alt="Центр Кременчука">
+</section>
+
+<section>
+    <h2>Висновок</h2>
+    <p>
+        Кременчук — це моє улюблене місце, тому що тут поєднуються комфорт,
+        краса природи та приємна атмосфера. Це місто, куди завжди хочеться повертатися.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Моє улюблене місце</p>
+</footer>
+
+</body>
+</html>
