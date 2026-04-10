@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кременчук — Місто Енергії та Прогресу | Конференція 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --blue: #004a99;
+            --yellow: #ffcc00;
+            --light-blue: #eef5ff;
+            --dark: #1a1a1a;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Montserrat', sans-serif; color: var(--dark); line-height: 1.8; background: #fdfdfd; }
+
+        /* Шапка сайту */
+        header {
+            position: fixed; width: 100%; top: 0; z-index: 1000;
+            background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(8px);
+            padding: 15px 5%; display: flex; justify-content: space-between; align-items: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        .logo { font-family: 'Oswald', sans-serif; font-size: 26px; color: var(--blue); font-weight: 700; text-transform: uppercase; }
+        nav a { text-decoration: none; color: var(--dark); margin-left: 20px; font-weight: 600; font-size: 13px; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: var(--blue); }
+
+        /* Головний екран */
+        .hero {
+            height: 100vh; background: var(--blue); display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center; color: white;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://upload.wikimedia.org/wikipedia/commons/e/e0/Kryukiv_Bridge_Kremenchuk.jpg');
+            background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .hero h1 { font-family: 'Oswald', sans-serif; font-size: clamp(3rem, 10vw, 7rem); letter-spacing: 10px; margin-bottom: 10px; text-shadow: 0 5px 20px rgba(0,0,0,0.5); }
+        .hero p { font-size: 20px; max-width: 900px; font-weight: 300; letter-spacing: 2px; }
+
+        /* Контентні секції */
+        section { padding: 80px 10%; }
+        .section-title { font-family: 'Oswald', sans-serif; font-size: 3rem; color: var(--blue); text-transform: uppercase; margin-bottom: 40px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 100px; height: 6px; background: var(--yellow); margin-top: 10px; }
+
+        .big-text { font-size: 1.1rem; color: #444; margin-bottom: 30px; }
+        .flex-container { display: flex; gap: 50px; align-items: flex-start; margin-bottom: 60px; }
+        .text-box { flex: 1.5; }
+        .img-box { flex: 1; position: sticky; top: 120px; }
+        .img-box img { width: 100%; border-radius: 15px; box-shadow: 0 15px 35px rgba(0,0,0,0.15); object-fit: cover; min-height: 350px; background: #eee; }
+
+        /* Картки */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.05); transition: 0.4s; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .card-img { width: 100%; height: 250px; object-fit: cover; background: #eee; }
+        .card-content { padding: 30px; }
+        .card-content h3 { font-family: 'Oswald', sans-serif; color: var(--blue); margin-bottom: 15px; font-size: 1.5rem; }
+
+        /* Список фактів */
+        .facts-list { background: var(--light-blue); padding: 50px; border-radius: 20px; list-style: none; }
+        .facts-list li { margin-bottom: 20px; padding-left: 30px; position: relative; font-size: 1.1rem; }
+        .facts-list li::before { content: '✔'; position: absolute; left: 0; color: var(--blue); font-weight: bold; }
+
+        /* Футер */
+        footer { background: var(--dark); color: #888; padding: 80px 10%; text-align: center; }
+        footer h2 { color: white; font-family: 'Oswald', sans-serif; margin-bottom: 20px; }
+        .footer-line { width: 50px; height: 2px; background: var(--yellow); margin: 20px auto; }
+
+        @media (max-width: 1024px) {
+            .flex-container { flex-direction: column; }
+            .img-box { position: static; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Kremenchuk Site</div>
+        <nav>
+            <a href="#about">Про місто</a>
+            <a href="#history">Історія</a>
+            <a href="#industry">Промисловість</a>
+            <a href="#nature">Локації</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>КРЕМЕНЧУК</h1>
+        <p>Головний промисловий та культурний центр Лівобережної України</p>
+    </div>
+
+    <!-- Секція ПРО МІСТО -->
+    <section id="about">
+        <h2 class="section-title">Візитна картка</h2>
+        <div class="flex-container">
+            <div class="text-box">
+                <p class="big-text"><b>Кременчук</b> — це не просто місто, це серце промисловості України та один із найважливіших транспортних вузлів. Розташований на берегах Дніпра, він об'єднує в собі величну історію та сучасний ритм життя. Хоча Кременчук не є обласним центром, за своєю економічною потужністю він випереджає багато великих міст країни.</p>
+                <p>Сьогодні Кременчук є адміністративним центром Кременчуцького району Полтавської області. Місто унікальне тим, що воно розрізане Дніпром на дві частини: лівобережну (основну) та правобережну (Крюків). Їх поєднує легендарний Крюківський міст.</p>
+                <br>
+                <ul class="facts-list">
+                    <li><b>Населення:</b> Понад 215 000 жителів.</li>
+                    <li><b>Географія:</b> Розташований на 49-й паралелі північної широти.</li>
+                    <li><b>Статус:</b> Входить до ТОП-10 найбільш економічно активних міст України.</li>
+                    <li><b>Освіта:</b> Понад 10 вищих навчальних закладів та коледжів.</li>
+                </ul>
+            </div>
+            <div class="img-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Kremenchuk_River_Station.jpg" alt="Кременчук Річковий вокзал" onerror="this.src='https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=800'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Секція ІСТОРІЯ -->
+    <section id="history" style="background: white;">
+        <h2 class="section-title">Історія через віки</h2>
+        <div class="flex-container" style="flex-direction: row-reverse;">
+            <div class="text-box">
+                <p class="big-text">Офіційною датою заснування Кременчука вважається <b>1571 рік</b>. Місто виникло як фортеця для захисту земель Речі Посполитої від набігів кримських татар та для контролю над переправою через Дніпро.</p>
+                <p><b>Цікаві історичні етапи:</b></p>
+                <br>
+                <p>1. <b>Козацька доба:</b> Кременчук був сотенним містом і відігравав роль стратегічної бази. У 1638 році тут було збудовано одну з найпотужніших фортець того часу за планом інженера Гійома де Боплана.</p>
+                <p>2. <b>Торговий розквіт:</b> У XIX столітті місто стало головним торговим портом Дніпра. Через Кременчук проходило до 50% усього річкового вантажообігу України. Місто славилося своїми ярмарками та суднобудуванням.</p>
+                <p>3. <b>Трагедія війни:</b> Під час Другої світової війни Кременчук був зруйнований на 97%. Це було одне з найбільш постраждалих міст СРСР. Проте завдяки неймовірній волі жителів, його було відбудовано за лічені роки.</p>
+            </div>
+            <div class="img-box">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Kremenchuk_Cathedral.jpg" alt="Історія міста" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Секція ПРОМИСЛОВІСТЬ -->
+    <section id="industry">
+        <h2 class="section-title">Промисловий гігант</h2>
+        <p class="big-text">Кременчук — це місто, яке виробляє все: від цукерок до космічних вагонів. Продукція кременчуцьких підприємств відома на всіх континентах.</p>
+        <div class="grid">
+            <div class="card">
+                <div class="card-content">
+                    <h3>АвтоКрАЗ</h3>
+                    <p>Легендарний завод вантажних автомобілів. Кременчуцькі всюдиходи — це символ надійності. Вони працюють у найскладніших умовах світу, від джунглів Африки до пісків Сахари.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Вагонобудівний завод (КВБЗ)</h3>
+                    <p>Тут створюють сучасні швидкісні поїзди "Тарпан", вагони метро та вантажні платформи. Це одне з небагатьох підприємств у світі, що має повний цикл виробництва залізничної техніки.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Нафтопереробний завод</h3>
+                    <p>Кременчуцький НПЗ — найбільше підприємство нафтопереробної галузі в Україні. Він забезпечує країну високоякісним пальним та є стратегічним об'єктом енергетичної безпеки.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Кондитерська сфера</h3>
+                    <p>Кременчук — це ще й "солодка столиця". Компанії <b>"Lukas"</b> та <b>"Roshen"</b> виробляють тут продукцію, яку експортують у понад 50 країн світу. Кременчуцькі круасани та цукерки — справжній бренд.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секція ПРИРОДА ТА ЛОКАЦІЇ -->
+    <section id="nature" style="background: var(--light-blue);">
+        <h2 class="section-title">Визначні місця</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Kryukiv_Bridge_Kremenchuk.jpg/800px-Kryukiv_Bridge_Kremenchuk.jpg" class="card-img" alt="Крюківський міст" onerror="this.src='https://images.unsplash.com/photo-1508672019048-805c876b67e2?w=800'">
+                <div class="card-content">
+                    <h3>Крюківський міст</h3>
+                    <p>Унікальна пам'ятка інженерної думки. Міст має два яруси: нижній для потягів та верхній для автомобілів. Його довжина — понад 1 км, і він є одним із символів стійкості міста.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800" class="card-img" alt="Парк" onerror="this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800'">
+                <div class="card-content">
+                    <h3>Придніпровський парк</h3>
+                    <p>Найкраща зона відпочинку. Тут розташована набережна, з якої відкривається вид на дніпровські острови. Парк славиться своєю алеєю сакур та величними дубами.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=800" class="card-img" alt="Скеля" onerror="this.src='https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800'">
+                <div class="card-content">
+                    <h3>Скеля «Гранітний реєстр»</h3>
+                    <p>Це вихід найдавніших гірських порід на берег Дніпра. Геологічна пам'ятка, вік якої сягає **3 мільярдів років**! Вона пам'ятає часи формування нашої планети.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2>Кременчук 2026 — Місто Твоїх Можливостей</h2>
+        <div class="footer-line"></div>
+        <p>Презентація підготовлена для студентської конференції "Мій рідний край"</p>
+        <p style="margin-top: 10px; font-size: 13px;">Всі права захищені &copy; Кременчуцький Коледж</p>
+    </footer>
+
+    <script>
+        // Анімація появи контенту при прокручуванні
+        const observerOptions = { threshold: 0.2 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, .card').forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(50px)";
+            el.style.transition = "1s ease-out";
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
